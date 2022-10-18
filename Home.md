@@ -123,7 +123,7 @@ origin < branchname >
 Finally, in your browser, navigate to your repository and click `Contribute` amd then `Open Pull Request`. There, please
 provide a title and description, with brevity, that describe your much-appreciated effort.
 
-## Contribution Guideline :
+## Contribution Guideline
 
 - Drop a :star: on the Github repository (It's optional)<br/>
 
